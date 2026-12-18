@@ -1,7 +1,6 @@
 import { FaCircle, FaEye, FaAngleLeft } from "react-icons/fa6";
 import './Sidebar.css';
 
-import { useState } from "react";
 
 function LiveBtn({ showLivePreview, toggleSideBySide }) {
   return (
@@ -31,8 +30,6 @@ function PrevBtn({ showPreview, togglePreviewOn }) {
 }
 
 function Sidebar({ goToSection, toggleSideBySide, togglePreviewOn, showPreview, showLivePreview, currentIndex }) {
-  const [ editMode, setEditMode ] = useState(false);
-
   return (
     <div className="sidebar">
       {/* { !showPreview && <LayoutController goToSection={goToSection} currentIndex={currentIndex}
