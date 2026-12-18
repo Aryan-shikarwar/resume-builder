@@ -2,22 +2,6 @@ import { FaCircle, FaEye, FaAngleLeft } from "react-icons/fa6";
 import './Sidebar.css';
 
 
-function LiveBtn({ showLivePreview, toggleSideBySide }) {
-  return (
-    <>
-      <div className="mode-btn-div">
-        <button type="button" className="mode-btn" onClick={toggleSideBySide}>
-          { showLivePreview
-            ? <FaCircle></FaCircle>
-            : (<> <FaCircle className="dual-icon-1"></FaCircle><FaCircle className="dual-icon-2"></FaCircle> </>)
-          }
-        </button>
-        <div className="sidebar-tooltip">{ showLivePreview ? 'Editor Only' : 'Live Preview' }</div>
-      </div>
-    </>
-  );
-}
-
 function PrevBtn({ showPreview, togglePreviewOn }) {
   return (
     <div className="prev-btn-div">
