@@ -1,4 +1,4 @@
-import { FaCircle, FaEye, FaAngleLeft } from "react-icons/fa6";
+import { FaEye, FaAngleLeft } from "react-icons/fa6";
 import './Sidebar.css';
 
 
