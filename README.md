@@ -62,6 +62,6 @@ src/
 public/         Static assets
 ```
 
-## License
+## Project provenance
 
-See the repository's license file for the applicable terms.
+This repository is an adaptation of an existing resume-builder codebase. The inherited HTML template previously displayed the title “Resume~Builder By Alvin”; the browser title is now neutral, but that source history is not a claim of sole authorship. Original third-party notices and any upstream license terms should be retained when redistributing the project.
