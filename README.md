@@ -1,84 +1,67 @@
-# Resume Builder: ATS-Friendly Resume Creator
+# Resume Builder
 
-![image](https://github.com/user-attachments/assets/98de8caa-1891-4875-a8c5-5649eddc332c)
+A browser-based resume editor aimed at developers and software engineers. Fill in your details, move between resume sections, and check the document preview while you work. The project also includes a PDF rendering flow.
 
+![Resume Builder preview](https://github.com/user-attachments/assets/98de8caa-1891-4875-a8c5-5649eddc332c)
 
-Resume Builder is a powerful tool designed to help you create **ATS (Applicant Tracking System) friendly resumes** that maximize your chances of getting shortlisted for job applications. Built with **React.js** and styled with **CSS**, this application ensures your resume is optimized for ATS scoring, helping you stand out in the competitive job market.
+## Current features
 
----
+- A short welcome screen before entering the editor.
+- Section-based resume editing.
+- A sidebar for moving between sections.
+- A live preview that can be shown alongside the editor.
+- A separate preview mode for reviewing the finished document.
+- PDF rendering using `@react-pdf/renderer`.
+- Drag-and-drop utilities are included in the project dependencies.
 
-## Features ✨
+The app is intended to help organise resume content and produce a document. It does not currently claim to provide a validated ATS score or guarantee that a resume will pass an applicant-tracking system.
 
-- **ATS-Optimized Resumes**: Create resumes tailored to pass through Applicant Tracking Systems with high scores.
-- **User-Friendly Interface**: Simple and intuitive design for easy resume creation.
-- **Real-Time Updates**: Utilizes **WebSockets** for real-time preview and updates.
-- **Customizable Templates**: Choose from a variety of professional templates.
-- **Download and Share**: Download your resume as a PDF or share it directly with employers.
+## Tech stack
 
----
+- React 18
+- JavaScript
+- CSS
+- Zustand for state management
+- `@react-pdf/renderer` and `pdfjs-dist` for PDF-related work
+- `@dnd-kit` for drag-and-drop interactions
+- Create React App (`react-scripts`)
 
-## Technologies Used 🛠️
+## Run locally
 
-- **Frontend**: React.js
-- **Styling**: CSS
-- **Real-Time Communication**: WebSockets
-- **Development Tools**: npm, Vercel (for deployment)
+You will need Node.js and npm.
 
----
+```bash
+git clone https://github.com/Aryan-shikarwar/resume-builder.git
+cd resume-builder
+npm install
+npm start
+```
 
-## Installation 🚀
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-Follow these steps to set up Resume Builder locally:
+## Available scripts
 
-1. **Clone the Repository**:
-   ```bash
-   git clone https://github.com/alvin-dotcom/resumebuldr.git
-   cd resumebuldr
-   ```
+```bash
+npm start
+npm run build
+npm test
+```
 
-2. **Install Dependencies**:
-   ```bash
-   npm install
-   ```
+## Project layout
 
-3. **Run the Development Server**:
-   ```bash
-   npm start
-   ```
+```text
+src/
+  components/
+    Form/       Resume input sections
+    ResumePdf/  Document preview and PDF components
+    Sidebar/    Section navigation and editor controls
+  helpers/      Shared helper functions
+  assets/       Application assets
+  App.js        First-visit flow and application entry
+  store.js      Shared application state
+public/         Static assets
+```
 
-4. **Open the App**:
-   Visit `http://localhost:3000` in your browser to start building your resume.
+## License
 
----
-
-## Usage 📄
-
-1. **Create Your Resume**:
-   - Fill in your personal details, work experience, education, skills, and other relevant sections.
-   - Use the real-time preview to see how your resume looks.
-
-2. **Optimize for ATS**:
-   - Follow the tips and guidelines provided to ensure your resume is ATS-friendly.
-
-3. **Download or Share**:
-   - Download your resume as a PDF or share it directly with potential employers.
-
----
-
-## License 📜
-
-This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
-
----
-
-## Contact 📩
-
-For questions, feedback, or collaboration opportunities, feel free to reach out:
-
-- **Email**: [Michael](mailto:michaelalvinalbert@gmail.com)
-- **GitHub**: [alvin-dotcom](https://github.com/alvin-dotcom)
-
----
-
-
-Thank you for checking out **Resume Builder**! We hope this tool helps you create the perfect resume and land your dream job. Happy job hunting! 🚀
+See the repository's license file for the applicable terms.
